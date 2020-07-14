@@ -2,3 +2,4 @@
   - [주차별 일지](https://github.com/Seongjun-Moon/Lowest-Price-Calculator/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EC%9D%BC%EC%A7%80)
     - [1주차](https://github.com/Seongjun-Moon/Lowest-Price-Calculator/wiki/1%EC%A3%BC%EC%B0%A8)
     - [2주차](https://github.com/Seongjun-Moon/Lowest-Price-Calculator/wiki/2%EC%A3%BC%EC%B0%A8)
+    - [최종](https://github.com/Seongjun-Moon/Lowest-Price-Calculator/wiki/%EC%B5%9C%EC%A2%85)
